@@ -1,12 +1,12 @@
 {
-    "schemaVersion":  1,
-    "versionCode":  37,
-    "versionName":  "1.2.25",
-    "apkUrl":  "https://github.com/ay612666/bz-releases/releases/download/v1.2.25/XuanAoBaZi-1.2.25-code37.apk",
-    "sha256":  "92d9e23487a5c16617068262455e40eaf2a5d4d2c001b8cae27eda4e674e5604",
-    "fileSize":  19506097,
-    "releaseNotes":  [
-                         "命盘页编辑入口更清晰；现有姓名、标签、备注编辑方式不变。"
-                     ],
-    "publishedAt":  "2026-11-17T15:08:24.3205466+08:00"
+  "schemaVersion": 1,
+  "versionCode": 38,
+  "versionName": "1.2.26",
+  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.26/XuanAoBaZi-1.2.26-code38.apk",
+  "sha256": "4345e5bc906d8a45f99c679bdb4402cded998a618b2b50ad1dd74768011910f6",
+  "fileSize": 19527333,
+  "releaseNotes": [
+    "基础盘新增年度专题分析，按年份和主题查看本命、大运与流年原文。"
+  ],
+  "publishedAt": "2026-12-15T10:33:07.2830527+08:00"
 }
