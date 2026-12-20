@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 38,
-  "versionName": "1.2.26",
-  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.26/XuanAoBaZi-1.2.26-code38.apk",
-  "sha256": "4345e5bc906d8a45f99c679bdb4402cded998a618b2b50ad1dd74768011910f6",
-  "fileSize": 19527333,
+  "versionCode": 39,
+  "versionName": "1.2.27",
+  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.27/XuanAoBaZi-1.2.27-code39.apk",
+  "sha256": "1f85dd94c15a46b7f56c68e06796adbfd94b428b0c260c4a3fa91fa79e5e0f2c",
+  "fileSize": 19547989,
   "releaseNotes": [
-    "基础盘新增年度专题分析，按年份和主题查看本命、大运与流年原文。"
+    "新增問事工作區：可沿用當前八字、手錄六爻並對照本卦、變卦及動爻。離開命盤後清空，不含解卦。"
   ],
-  "publishedAt": "2026-12-15T10:33:07.2830527+08:00"
+  "publishedAt": "2026-12-20T21:03:49.3656784+08:00"
 }
