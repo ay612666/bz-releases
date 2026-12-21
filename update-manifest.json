@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 39,
-  "versionName": "1.2.27",
-  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.27/XuanAoBaZi-1.2.27-code39.apk",
-  "sha256": "1f85dd94c15a46b7f56c68e06796adbfd94b428b0c260c4a3fa91fa79e5e0f2c",
-  "fileSize": 19547989,
+  "versionCode": 40,
+  "versionName": "1.2.28",
+  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.28/XuanAoBaZi-1.2.28-code40.apk",
+  "sha256": "0ce78e86d9b93a6bd01c68a5d0343e38fb731638bf90f65d3a6d5dcbb6f3e413",
+  "fileSize": 19555429,
   "releaseNotes": [
-    "新增問事工作區：可沿用當前八字、手錄六爻並對照本卦、變卦及動爻。離開命盤後清空，不含解卦。"
+    "問事工作區新增基礎裝卦。手錄六爻後展開查看卦宮、世應、納甲、五行及六親，動爻旁對照變爻。"
   ],
-  "publishedAt": "2026-12-20T21:03:49.3656784+08:00"
+  "publishedAt": "2026-12-21T19:59:01.5810118+08:00"
 }
