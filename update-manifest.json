@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 40,
-  "versionName": "1.2.28",
-  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.28/XuanAoBaZi-1.2.28-code40.apk",
-  "sha256": "0ce78e86d9b93a6bd01c68a5d0343e38fb731638bf90f65d3a6d5dcbb6f3e413",
-  "fileSize": 19555429,
+  "versionCode": 41,
+  "versionName": "1.2.29",
+  "apkUrl": "https://github.com/ay612666/bz-releases/releases/download/v1.2.29/XuanAoBaZi-1.2.29-code41.apk",
+  "sha256": "645c4dda3a8ab45ca1ab2b854ce4aae6ecbee64fb0938b4f6cfeef0c61a2d477",
+  "fileSize": 19573905,
   "releaseNotes": [
-    "問事工作區新增基礎裝卦。手錄六爻後展開查看卦宮、世應、納甲、五行及六親，動爻旁對照變爻。"
+    "新增工作問事，可選年份、留任、升職或轉職，複製溝通建議並查看八字原文。六爻可按實物硬幣背面數記錄。"
   ],
-  "publishedAt": "2026-12-21T19:59:01.5810118+08:00"
+  "publishedAt": "2026-12-21T20:22:19.5211273+08:00"
 }
